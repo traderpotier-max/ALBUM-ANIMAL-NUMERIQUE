@@ -18,3 +18,4 @@ If you are developing a production application, we recommend using TypeScript wi
 # Album-Animal
 # AnimalAlbum
 # Num-rique-Album-Animal
+# Num-rique-Album-Animal
