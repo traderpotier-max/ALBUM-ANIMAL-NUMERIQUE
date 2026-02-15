@@ -54,22 +54,29 @@ export default function App() {
           </div>
           <div className="relative z-10 text-center px-4 max-w-5xl">
             <motion.h1 initial={{ y: 20, opacity: 0 }} animate={{ y: 0, opacity: 1 }} className="text-5xl md:text-7xl font-black mb-4 text-white">
-              Transformez Vos Souvenirs en Héritage Numérique
+              Transformez les souvenirs de votre animal en un album premium unique 🐾
             </motion.h1>
-            <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.3 }} className="text-lg md:text-xl text-gray-300 mb-8 max-w-3xl mx-auto">
-              Créez un album interactif professionnel pour votre compagnon.
+            <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.2 }} className="text-base md:text-lg text-gray-300 max-w-3xl mx-auto">
+              4 histoires personnalisées, 10 créations artistiques, une salle des trophées et une biographie émotionnelle.
+            </motion.p>
+            <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.3 }} className="text-base md:text-lg text-gray-300 mb-8 max-w-3xl mx-auto">
+              Chaque album est un vrai livre souvenir qui immortalise votre lien unique avec votre compagnon.
             </motion.p>
             <motion.a href="https://docs.google.com/forms/d/e/1FAIpQLSfSKDA_ZWoBCn-5lpx5z5Jt6AScqkPYZhHWmBYTsR80mH85YA/viewform?usp=dialog" target="_blank" rel="noopener noreferrer"
-              initial={{ scale: 0.9, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} whileHover={{ scale: 1.05 }} transition={{ delay: 0.4 }}
-              className="inline-block px-8 py-4 rounded-full text-lg font-bold bg-red-600 text-white shadow-[0_0_0_0_rgba(220,38,38,0.7)] hover:shadow-[0_0_24px_6px_rgba(220,38,38,0.5)] transition-shadow">
-              Commencer Mon Projet Gratuitement
+              initial={{ scale: 0.95, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} whileHover={{ scale: 1.02 }} transition={{ delay: 0.4 }}
+              className="inline-block px-8 py-4 rounded-full text-lg font-bold bg-yellow-400 text-black shadow-[0_0_0_0_rgba(251,191,36,0.6)] hover:shadow-[0_0_24px_6px_rgba(251,191,36,0.35)] transition-shadow">
+              Lancer la création de mon album
             </motion.a>
-            <div className="mt-6 flex items-center justify-center gap-3 flex-wrap">
-              {['Sans engagement', '5 minutes suffisent', 'Résultat personnalisé garanti'].map(b => (
-                <div key={b} className="px-4 py-2 rounded-full bg-white/10 border border-white/15 text-sm flex items-center gap-2">
-                  <Check className="w-4 h-4 text-white" />{b}
-                </div>
-              ))}
+            <div className="mt-3 text-sm text-gray-300">Paiement sécurisé • Livraison 3–5 jours • Satisfaction garantie 💯</div>
+            <div className="mt-4 text-gray-200 max-w-3xl mx-auto">
+              Plus qu’un album photo : un véritable livre‑mémoire racontant l’histoire de votre animal, avec narration, créations artistiques et trophées exclusifs.
+            </div>
+            <div className="mt-6 flex flex-wrap items-center justify-center gap-4 text-white/90">
+              <div className="flex items-center gap-2 text-sm"><BookOpen className="w-5 h-5" /> Histoires</div>
+              <div className="flex items-center gap-2 text-sm"><Palette className="w-5 h-5" /> Créations artistiques</div>
+              <div className="flex items-center gap-2 text-sm"><Award className="w-5 h-5" /> Trophées</div>
+              <div className="flex items-center gap-2 text-sm"><ImageIcon className="w-5 h-5" /> Galerie illimitée</div>
+              <div className="flex items-center gap-2 text-sm"><Heart className="w-5 h-5" /> Biographie émotionnelle</div>
             </div>
           </div>
         </section>
